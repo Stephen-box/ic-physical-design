@@ -1,0 +1,18 @@
+{
+  "name": "ic-physical-design",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IC Physical Design & Digital Backend Engineering Handbook (Bilingual EN/ZH)",
+  "author": "Bogues Huang",
+  "license": "CC-BY-NC-SA-4.0",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "^0.22.0",
+    "katex": "^0.16.21",
+    "vitepress": "^1.6.3"
+  }
+}

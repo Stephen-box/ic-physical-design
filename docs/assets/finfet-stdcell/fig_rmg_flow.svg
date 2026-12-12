@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="474" viewBox="0 0 1200 474" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="474" fill="#FFFFFF"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >Replacement-metal-gate (gate-last) flow for a bulk FinFET</text>
+<text x="28.0" y="62.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >Simplified front-end sequence. Highlighted steps 3 and 7 anchor most self-alignment: everything is built around the sacrificial poly, then it is swapped out.</text>
+<rect x="30.00" y="130.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="56" cy="158" r="14" fill="#9AA9B8"/>
+<text x="56.0" y="163.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >1</text>
+<text x="80.0" y="164.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Fin pattern</text>
+<text x="80.0" y="190.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >SADP / SAQP</text>
+<rect x="320.00" y="130.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="346" cy="158" r="14" fill="#9AA9B8"/>
+<text x="346.0" y="163.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >2</text>
+<text x="370.0" y="164.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >STI fill &amp; recess</text>
+<text x="370.0" y="190.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >+ well / PTS implants</text>
+<text x="370.0" y="209.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >recess sets H_fin</text>
+<rect x="610.00" y="130.00" width="252.00" height="100.00" fill="#FFF4EA" stroke="#E8843B" stroke-width="2.2" rx="10"/>
+<circle cx="636" cy="158" r="14" fill="#E8843B"/>
+<text x="636.0" y="163.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >3</text>
+<text x="660.0" y="164.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Sacrificial poly gate</text>
+<text x="660.0" y="190.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >PO mask</text>
+<rect x="900.00" y="130.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="926" cy="158" r="14" fill="#9AA9B8"/>
+<text x="926.0" y="163.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >4</text>
+<text x="950.0" y="164.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Gate spacers</text>
+<rect x="30.00" y="295.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="56" cy="323" r="14" fill="#9AA9B8"/>
+<text x="56.0" y="328.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >5</text>
+<text x="80.0" y="329.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >S/D recess &amp; epitaxy</text>
+<text x="80.0" y="355.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >Si:P (NMOS) / SiGe (PMOS)</text>
+<rect x="320.00" y="295.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="346" cy="323" r="14" fill="#9AA9B8"/>
+<text x="346.0" y="328.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >6</text>
+<text x="370.0" y="329.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >ILD fill &amp; planarize</text>
+<text x="370.0" y="355.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >CMP</text>
+<rect x="610.00" y="295.00" width="252.00" height="100.00" fill="#FFF4EA" stroke="#E8843B" stroke-width="2.2" rx="10"/>
+<circle cx="636" cy="323" r="14" fill="#E8843B"/>
+<text x="636.0" y="328.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >7</text>
+<text x="660.0" y="329.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Poly removal</text>
+<text x="660.0" y="355.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >SDB fin cut at cell edges</text>
+<text x="660.0" y="374.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >HKMG fill in active gates</text>
+<rect x="900.00" y="295.00" width="252.00" height="100.00" fill="#F3F6FA" stroke="#9AA9B8" stroke-width="1.2" rx="10"/>
+<circle cx="926" cy="323" r="14" fill="#9AA9B8"/>
+<text x="926.0" y="328.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >8</text>
+<text x="950.0" y="329.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Contacts</text>
+<text x="950.0" y="355.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >MD trench contacts</text>
+<text x="950.0" y="374.0" font-size="12.5" fill="#5B6573" font-weight="400" text-anchor="start" >+ gate contacts</text>
+<line x1="286" y1="180.0" x2="314" y2="180.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="576" y1="180.0" x2="604" y2="180.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="866" y1="180.0" x2="894" y2="180.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="286" y1="345.0" x2="314" y2="345.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="576" y1="345.0" x2="604" y2="345.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="866" y1="345.0" x2="894" y2="345.0" stroke="#5B6573" stroke-width="2" marker-end="url(#arrg)"/>
+<path d="M1026.0,233 L1026.0,262.5 L156.0,262.5 L156.0,289" stroke="#5B6573" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrg)"/>
+<g id="attribution-footer">
+<line x1="28" y1="444" x2="1172" y2="444" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1172" y="463" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>

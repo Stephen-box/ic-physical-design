@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="959" viewBox="0 0 1440 959" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker></defs>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1440" height="959" fill="#FFFFFF"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >Fig. 6  Cell-Edge Isolation (Section B–B′): DDB vs. SDB / CPODE at Identical CPP Scale</text>
+<text x="28.0" y="62.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >Same gate pitch (CPP) in both panels, aligned on the left active gate. SDB moves the right cell closer by exactly 1 CPP.</text>
+<text x="300.0" y="104.0" font-size="12.5" fill="#5B6573" font-weight="700" text-anchor="middle" >Gate 0 (aligned)</text>
+<line x1="300.00" y1="112.00" x2="300.00" y2="795.00" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4" />
+<text x="450.0" y="104.0" font-size="12.5" fill="#5B6573" font-weight="700" text-anchor="middle" >+1 CPP</text>
+<line x1="450.00" y1="112.00" x2="450.00" y2="795.00" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4" />
+<text x="600.0" y="104.0" font-size="12.5" fill="#5B6573" font-weight="700" text-anchor="middle" >+2 CPP</text>
+<line x1="600.00" y1="112.00" x2="600.00" y2="795.00" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4" />
+<text x="750.0" y="104.0" font-size="12.5" fill="#5B6573" font-weight="700" text-anchor="middle" >+3 CPP</text>
+<line x1="750.00" y1="112.00" x2="750.00" y2="795.00" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4" />
+<text x="28.0" y="150.0" font-size="16" fill="#B42318" font-weight="700" text-anchor="start" >(a) DDB — Double Diffusion Break (2 dummy gates = 2 CPP isolation)</text>
+<rect x="180.00" y="260.00" width="709.50" height="120.00" fill="#6E9BC5" stroke="#2D5680" stroke-width="1.2" />
+<line x1="180.00" y1="330.00" x2="889.50" y2="330.00" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="6,4" />
+<rect x="457.50" y="260.00" width="135.00" height="92.00" fill="#DCE3EA" stroke="#94A3B8" stroke-width="1" />
+<rect x="268.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="320.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="280.00" y="204.00" width="40.00" height="56.00" fill="#F2C230" stroke="#B98B0A" stroke-width="0.8" />
+<rect x="284.00" y="208.00" width="32.00" height="52.00" fill="#E8843B" stroke="none" stroke-width="1.0" />
+<rect x="418.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="470.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="430.00" y="204.00" width="40.00" height="56.00" fill="#B9A79A" stroke="#6B5A4E" stroke-width="0.9" />
+<rect x="430.00" y="204.00" width="40.00" height="56.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.55"/>
+<rect x="568.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="620.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="580.00" y="204.00" width="40.00" height="56.00" fill="#B9A79A" stroke="#6B5A4E" stroke-width="0.9" />
+<rect x="580.00" y="204.00" width="40.00" height="56.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.55"/>
+<rect x="718.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="770.00" y="204.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="730.00" y="204.00" width="40.00" height="56.00" fill="#F2C230" stroke="#B98B0A" stroke-width="0.8" />
+<rect x="734.00" y="208.00" width="32.00" height="52.00" fill="#E8843B" stroke="none" stroke-width="1.0" />
+<polygon points="351.00,238.00 399.00,238.00 409.00,250.00 409.00,308.00 395.00,322.00 355.00,322.00 341.00,308.00 341.00,250.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" stroke-linejoin="round" />
+<rect x="349.00" y="168.00" width="52.00" height="74.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<text x="375.0" y="210.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >MD</text>
+<polygon points="651.00,238.00 699.00,238.00 709.00,250.00 709.00,308.00 695.00,322.00 655.00,322.00 641.00,308.00 641.00,250.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" stroke-linejoin="round" />
+<rect x="649.00" y="168.00" width="52.00" height="74.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<text x="675.0" y="210.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >MD</text>
+<text x="300.0" y="194.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="middle" >Active</text>
+<text x="450.0" y="194.0" font-size="13.5" fill="#6B5A4E" font-weight="700" text-anchor="middle" >Dummy 1</text>
+<text x="600.0" y="194.0" font-size="13.5" fill="#6B5A4E" font-weight="700" text-anchor="middle" >Dummy 2</text>
+<text x="750.0" y="194.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="middle" >Active</text>
+<line x1="525.00" y1="174.00" x2="525.00" y2="278.00" stroke="#15803D" stroke-width="2" stroke-dasharray="7,5" />
+<line x1="525.00" y1="324.00" x2="525.00" y2="394.00" stroke="#15803D" stroke-width="2" stroke-dasharray="7,5" />
+<text x="525.0" y="166.0" font-size="13" fill="#15803D" font-weight="700" text-anchor="middle" >cell boundary</text>
+<text x="525.0" y="296.0" font-size="12.5" fill="#334155" font-weight="700" text-anchor="middle" >Fin removed</text>
+<text x="525.0" y="314.0" font-size="12" fill="#5B6573" font-weight="400" text-anchor="middle" >(STI oxide fill)</text>
+<line x1="375.00" y1="240.00" x2="375.00" y2="426.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="675.00" y1="240.00" x2="675.00" y2="426.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="375.0" y1="422.0" x2="675.0" y2="422.0" stroke="#C62828" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="525.0" y="415.0" font-size="13" fill="#C62828" font-weight="700" text-anchor="middle" ></text>
+<text x="525.0" y="444.0" font-size="13.5" fill="#C62828" font-weight="700" text-anchor="middle" >Isolation overhead = 2 CPP (2 dummy-gate slots; 1 CPP per cell edge)</text>
+<text x="1010.0" y="225.0" font-size="15" fill="#B42318" font-weight="700" text-anchor="start" >DDB (16/14 nm typical)</text>
+<text x="1010.0" y="253.0" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• Two dummy gates, each sitting on one</text>
+<text x="1010.0" y="271.9" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >  cut fin end (fin-end protection).</text>
+<text x="1010.0" y="299.8" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• Cell boundary sits midway between</text>
+<text x="1010.0" y="318.7" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >  Dummy 1 and Dummy 2 (half-CPP poly offset).</text>
+<text x="1010.0" y="346.6" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• Active-to-active span across the edge = 3 CPP.</text>
+<text x="28.0" y="490.0" font-size="16" fill="#15803D" font-weight="700" text-anchor="start" >(b) SDB / CPODE — Single Diffusion Break (1 shared dummy gate = 1 CPP isolation)</text>
+<rect x="180.00" y="600.00" width="559.50" height="120.00" fill="#6E9BC5" stroke="#2D5680" stroke-width="1.2" />
+<line x1="180.00" y1="670.00" x2="739.50" y2="670.00" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="6,4" />
+<rect x="433.00" y="600.00" width="34.00" height="102.00" fill="#DCE3EA" stroke="#94A3B8" stroke-width="1" />
+<rect x="268.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="320.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="280.00" y="544.00" width="40.00" height="56.00" fill="#F2C230" stroke="#B98B0A" stroke-width="0.8" />
+<rect x="284.00" y="548.00" width="32.00" height="52.00" fill="#E8843B" stroke="none" stroke-width="1.0" />
+<rect x="418.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="470.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="430.00" y="544.00" width="40.00" height="56.00" fill="#B9A79A" stroke="#6B5A4E" stroke-width="0.9" />
+<rect x="430.00" y="544.00" width="40.00" height="56.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.55"/>
+<rect x="568.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="620.00" y="544.00" width="12.00" height="56.00" fill="#C9D7C4" stroke="#8FA58A" stroke-width="0.8" />
+<rect x="580.00" y="544.00" width="40.00" height="56.00" fill="#F2C230" stroke="#B98B0A" stroke-width="0.8" />
+<rect x="584.00" y="548.00" width="32.00" height="52.00" fill="#E8843B" stroke="none" stroke-width="1.0" />
+<polygon points="351.00,578.00 399.00,578.00 409.00,590.00 409.00,648.00 395.00,662.00 355.00,662.00 341.00,648.00 341.00,590.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" stroke-linejoin="round" />
+<rect x="349.00" y="508.00" width="52.00" height="74.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<text x="375.0" y="550.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >MD</text>
+<polygon points="501.00,578.00 549.00,578.00 559.00,590.00 559.00,648.00 545.00,662.00 505.00,662.00 491.00,648.00 491.00,590.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" stroke-linejoin="round" />
+<rect x="499.00" y="508.00" width="52.00" height="74.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<text x="525.0" y="550.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >MD</text>
+<text x="300.0" y="534.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="middle" >Active</text>
+<text x="450.0" y="534.0" font-size="12" fill="#6B5A4E" font-weight="700" text-anchor="middle" >Shared dummy</text>
+<text x="600.0" y="534.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="middle" >Active</text>
+<line x1="450.00" y1="702.00" x2="450.00" y2="734.00" stroke="#15803D" stroke-width="2" stroke-dasharray="7,5" />
+<text x="450.0" y="506.0" font-size="13" fill="#15803D" font-weight="700" text-anchor="middle" >cell boundary</text>
+<path d="M340.5,742.0 L446.0,690.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="446.0" cy="690.0" r="2.6" fill="#7A8594"/>
+<text x="337.5" y="747.0" font-size="12.5" fill="#334155" font-weight="700" text-anchor="end" >SDB cut: narrow oxide trench</text>
+<text x="337.5" y="763.0" font-size="12" fill="#5B6573" font-weight="400" text-anchor="end" >right under the dummy gate</text>
+<rect x="745.50" y="594.00" width="144.00" height="132.00" fill="#ECFDF3" stroke="#15803D" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="817.5" y="652.0" font-size="14" fill="#15803D" font-weight="700" text-anchor="middle" >Saved space</text>
+<text x="817.5" y="672.0" font-size="14" fill="#15803D" font-weight="700" text-anchor="middle" >exactly 1 CPP</text>
+<line x1="375.00" y1="580.00" x2="375.00" y2="790.00" stroke="#15803D" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="525.00" y1="580.00" x2="525.00" y2="790.00" stroke="#15803D" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="375.00" y1="786.00" x2="525.00" y2="786.00" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="450.0" y="808.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >Overhead = 1 CPP (0.5 / edge)</text>
+<line x1="606.00" y1="786.00" x2="744.00" y2="786.00" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="675.0" y="808.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >Right active shifts left by 1 CPP</text>
+<text x="1010.0" y="565.0" font-size="15" fill="#15803D" font-weight="700" text-anchor="start" >SDB / CPODE (10/7 nm onward)</text>
+<text x="1010.0" y="593.0" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• After sacrificial poly removal (RMG, §2.1),</text>
+<text x="1010.0" y="611.9" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >  a deep oxide cut is etched inside the single</text>
+<text x="1010.0" y="630.8" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >  boundary gate trench (self-aligned, width ≤ Lg).</text>
+<text x="1010.0" y="658.7" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• Active-to-active span drops from 3 to 2 CPP.</text>
+<text x="1010.0" y="686.6" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >• Cell width shrinks from (Ng + 2) to (Ng + 1) CPP,</text>
+<text x="1010.0" y="705.5" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >  saving 1 / (Ng + 2) per cell.</text>
+<rect x="28.00" y="835.00" width="1384.00" height="44.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" rx="6"/>
+<text x="46.0" y="862.0" font-size="13.5" fill="#1F2937" font-weight="700" text-anchor="start" >Exact arithmetic:</text>
+<text x="170.0" y="862.0" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >for Ng = 2 active gates (the NAND2 of Fig. 3/Fig. 4), DDB width is 4 CPP vs. SDB 3 CPP (25% saving); for Ng = 3–5 gates, the saving is 14–20%.</text>
+<g id="attribution-footer">
+<line x1="28" y1="929" x2="1412" y2="929" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1412" y="948" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1424" viewBox="0 0 1600 1424" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker></defs>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1600" height="1424" fill="#FFFFFF"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >Fig. 4 Top view: a 3-CPP cell sitting on the fin grid and the gate (poly) grid</text>
+<text x="28.0" y="64.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >An unflipped cell: 8 fin pitches tall, 2 fins per transistor, single-diffusion-break edges (§5.2).</text>
+<text x="28.0" y="83.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >The rows above and below are flipped and share its power rails and wells (§5.1). A–A′ and B–B′ mark the cuts of Fig. 2 and Fig. 3.</text>
+<clipPath id="fr"><rect x="370" y="210" width="820" height="1020"/></clipPath>
+<g clip-path="url(#fr)">
+<rect x="370.00" y="210.00" width="820.00" height="510.00" fill="#F2F7EC" stroke="none" stroke-width="1.0" />
+<rect x="370.00" y="720.00" width="820.00" height="510.00" fill="#F7F9FC" stroke="none" stroke-width="1.0" />
+<rect x="540.00" y="380.00" width="480.00" height="340.00" fill="#E6F1DC" stroke="none" stroke-width="1.0" />
+<rect x="540.00" y="720.00" width="480.00" height="340.00" fill="#F1F4F9" stroke="none" stroke-width="1.0" />
+<line x1="370.00" y1="720.00" x2="1190.00" y2="720.00" stroke="#6BAF5B" stroke-width="1.2" stroke-dasharray="6,4" />
+<line x1="370.00" y1="167.50" x2="1190.00" y2="167.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<rect x="370.00" y="243.50" width="820.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<line x1="370.00" y1="337.50" x2="1190.00" y2="337.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<line x1="370.00" y1="422.50" x2="1190.00" y2="422.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<rect x="370.00" y="498.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="1045.00" y="498.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="565.00" y="498.50" width="430.00" height="18.00" fill="#6E9BC5" stroke="#4E7BA6" stroke-width="0.8" />
+<rect x="370.00" y="583.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="1045.00" y="583.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="565.00" y="583.50" width="430.00" height="18.00" fill="#6E9BC5" stroke="#4E7BA6" stroke-width="0.8" />
+<line x1="370.00" y1="677.50" x2="1190.00" y2="677.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<line x1="370.00" y1="762.50" x2="1190.00" y2="762.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<rect x="370.00" y="838.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="1045.00" y="838.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="565.00" y="838.50" width="430.00" height="18.00" fill="#6E9BC5" stroke="#4E7BA6" stroke-width="0.8" />
+<rect x="370.00" y="923.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="1045.00" y="923.50" width="145.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<rect x="565.00" y="923.50" width="430.00" height="18.00" fill="#6E9BC5" stroke="#4E7BA6" stroke-width="0.8" />
+<line x1="370.00" y1="1017.50" x2="1190.00" y2="1017.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<line x1="370.00" y1="1102.50" x2="1190.00" y2="1102.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<rect x="370.00" y="1178.50" width="820.00" height="18.00" fill="#BCD1E6" stroke="none" stroke-width="1.0" />
+<line x1="370.00" y1="1272.50" x2="1190.00" y2="1272.50" stroke="#A9C3DD" stroke-width="1.1" stroke-dasharray="7,5" />
+<rect x="195.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="195.00" y="393.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="195.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="355.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="355.00" y="393.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="355.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="515.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="515.00" y="393.00" width="25.00" height="654.00" fill="#E4DAD2" stroke="none" stroke-width="1.0" />
+<rect x="515.00" y="393.00" width="25.00" height="654.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.35"/>
+<rect x="540.00" y="393.00" width="25.00" height="654.00" fill="#B9A79A" stroke="none" stroke-width="1.0" />
+<rect x="540.00" y="393.00" width="25.00" height="654.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.7"/>
+<rect x="515.00" y="393.00" width="50.00" height="654.00" fill="none" stroke="#7D6B5E" stroke-width="0.8" />
+<rect x="515.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="675.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="675.00" y="393.00" width="50.00" height="654.00" fill="#E8843B" stroke="#B4541A" stroke-width="0.8" />
+<rect x="675.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="835.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="835.00" y="393.00" width="50.00" height="654.00" fill="#E8843B" stroke="#B4541A" stroke-width="0.8" />
+<rect x="835.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="995.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1020.00" y="393.00" width="25.00" height="654.00" fill="#E4DAD2" stroke="none" stroke-width="1.0" />
+<rect x="1020.00" y="393.00" width="25.00" height="654.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.35"/>
+<rect x="995.00" y="393.00" width="25.00" height="654.00" fill="#B9A79A" stroke="none" stroke-width="1.0" />
+<rect x="995.00" y="393.00" width="25.00" height="654.00" fill="url(#hatch)" stroke="none" stroke-width="1.0" opacity="0.7"/>
+<rect x="995.00" y="393.00" width="50.00" height="654.00" fill="none" stroke="#7D6B5E" stroke-width="0.8" />
+<rect x="995.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1155.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1155.00" y="393.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1155.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1315.00" y="-287.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1315.00" y="393.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="1315.00" y="1073.00" width="50.00" height="654.00" fill="#F6C9A3" stroke="none" stroke-width="0.8" />
+<rect x="596.00" y="470.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="596.00" y="810.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="756.00" y="470.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="756.00" y="810.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="916.00" y="470.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="916.00" y="810.50" width="48.00" height="159.00" fill="#8E4FD6" stroke="#5B2A9A" stroke-width="1" fill-opacity="0.95"/>
+<rect x="680.00" y="700.00" width="40.00" height="40.00" fill="#1F2937" stroke="#0B1220" stroke-width="1" />
+<rect x="840.00" y="700.00" width="40.00" height="40.00" fill="#1F2937" stroke="#0B1220" stroke-width="1" />
+<rect x="370.00" y="343.00" width="820.00" height="74.00" fill="#EBA3A3" stroke="none" stroke-width="1.0" fill-opacity="0.75"/>
+<rect x="540.00" y="343.00" width="480.00" height="74.00" fill="#D64545" stroke="none" stroke-width="1.0" fill-opacity="0.78"/>
+<rect x="370.00" y="1023.00" width="820.00" height="74.00" fill="#A8BFEE" stroke="none" stroke-width="1.0" fill-opacity="0.75"/>
+<rect x="540.00" y="1023.00" width="480.00" height="74.00" fill="#2F64D6" stroke="none" stroke-width="1.0" fill-opacity="0.78"/>
+<rect x="195.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="195.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="355.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="355.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="515.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="515.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="675.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="675.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="835.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="835.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="995.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="995.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1155.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1155.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1315.00" y="343.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1315.00" y="393.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="370.00" y="367.00" width="820.00" height="26.00" fill="#FFFFFF" stroke="none" stroke-width="1.0" fill-opacity="0.35"/>
+<rect x="195.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="195.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="355.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="355.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="515.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="515.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="675.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="675.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="835.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="835.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="995.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="995.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1155.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1155.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1315.00" y="1023.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="1315.00" y="1073.00" width="50.00" height="24.00" fill="#F4AC6E" stroke="#8F4512" stroke-width="0.8" fill-opacity="0.45"/>
+<rect x="370.00" y="1047.00" width="820.00" height="26.00" fill="#FFFFFF" stroke="none" stroke-width="1.0" fill-opacity="0.35"/>
+<rect x="372.00" y="367.00" width="816.00" height="26.00" fill="none" stroke="#111827" stroke-width="1.4" stroke-dasharray="6,4"/>
+<rect x="372.00" y="1047.00" width="816.00" height="26.00" fill="none" stroke="#111827" stroke-width="1.4" stroke-dasharray="6,4"/>
+</g>
+<rect x="370.00" y="210.00" width="820.00" height="1020.00" fill="none" stroke="#CBD5E1" stroke-width="1" />
+<text x="550.0" y="363.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="start" >VDD</text>
+<text x="550.0" y="1091.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="start" >VSS</text>
+<rect x="540.00" y="380.00" width="480.00" height="680.00" fill="none" stroke="#15803D" stroke-width="2.4" stroke-dasharray="9,5"/>
+<text x="455.0" y="640.0" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >neighbor</text>
+<text x="1105.0" y="640.0" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >neighbor</text>
+<text x="455.0" y="545.5" font-size="13" fill="#3F7A2E" font-weight="700" text-anchor="middle" >N-well</text>
+<text x="455.0" y="562.4" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >(PMOS)</text>
+<text x="455.0" y="885.5" font-size="13" fill="#2D5680" font-weight="700" text-anchor="middle" >P-well</text>
+<text x="455.0" y="902.4" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >(NMOS)</text>
+<line x1="700.00" y1="188.00" x2="700.00" y2="1252.00" stroke="#111827" stroke-width="1.6" stroke-dasharray="12,4,2,4" />
+<text x="692.0" y="184.0" font-size="16" fill="#1F2937" font-weight="700" text-anchor="end" >A′</text>
+<text x="692.0" y="1268.0" font-size="16" fill="#1F2937" font-weight="700" text-anchor="end" >A</text>
+<line x1="340.00" y1="932.50" x2="1220.00" y2="932.50" stroke="#111827" stroke-width="1.6" stroke-dasharray="12,4,2,4" />
+<text x="332.0" y="938.5" font-size="16" fill="#1F2937" font-weight="700" text-anchor="end" >B</text>
+<text x="1228.0" y="938.5" font-size="16" fill="#1F2937" font-weight="700" text-anchor="start" >B′</text>
+<line x1="860.00" y1="343.00" x2="860.00" y2="134.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="1020.00" y1="343.00" x2="1020.00" y2="134.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="860.0" y1="130.0" x2="1020.0" y2="130.0" stroke="#C62828" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="940.0" y="123.0" font-size="13" fill="#C62828" font-weight="700" text-anchor="middle" >1 CPP</text>
+<rect x="589.48" y="287.00" width="381.04" height="20.80" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="0.8" rx="5" fill-opacity="0.95"/><text x="780.0" y="302.0" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >row above: flipped, shares the VDD rail and the N-well</text>
+<rect x="589.48" y="1135.00" width="381.04" height="20.80" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="0.8" rx="5" fill-opacity="0.95"/><text x="780.0" y="1150.0" font-size="13" fill="#5B6573" font-weight="400" text-anchor="middle" >row below: flipped, shares the VSS rail and the P-well</text>
+<line x1="340.0" y1="507.5" x2="340.0" y2="592.5" stroke="#C62828" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="333.0" y="554.5" font-size="13" fill="#C62828" font-weight="700" text-anchor="end" >fin pitch</text>
+<line x1="210.00" y1="380.00" x2="540.00" y2="380.00" stroke="#15803D" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="210.00" y1="1060.00" x2="540.00" y2="1060.00" stroke="#15803D" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="220" y1="380" x2="220" y2="1060" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/>
+<text x="210.0" y="702.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="end" >cell height</text>
+<text x="210.0" y="720.2" font-size="13.5" fill="#15803D" font-weight="400" text-anchor="end" >= row height</text>
+<text x="210.0" y="738.5" font-size="13.5" fill="#15803D" font-weight="400" text-anchor="end" >= 8 fin pitches</text>
+<line x1="540.00" y1="1060.00" x2="540.00" y2="1380.00" stroke="#6B7280" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="1020.00" y1="1060.00" x2="1020.00" y2="1380.00" stroke="#6B7280" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="542" y1="1300" x2="698" y2="1300" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="620.0" y="1292.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >SITE</text>
+<line x1="702" y1="1300" x2="858" y2="1300" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="780.0" y="1292.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >SITE</text>
+<line x1="862" y1="1300" x2="1018" y2="1300" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="940.0" y="1292.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >SITE</text>
+<line x1="542" y1="1365" x2="1018" y2="1365" stroke="#15803D" stroke-width="1.6" marker-start="url(#arrG)" marker-end="url(#arrG)"/><text x="780.0" y="1357.0" font-size="13.5" fill="#15803D" font-weight="700" text-anchor="middle" >cell width = 3 CPP = 3 SITEs</text>
+<text x="1320.0" y="230.0" font-size="13.5" fill="#B42318" font-weight="700" text-anchor="start" >VDD rail (M0 or M1)</text>
+<text x="1320.0" y="248.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >centered on the cell edge;</text>
+<text x="1320.0" y="266.4" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >half belongs to the row above</text>
+<path d="M1312.0,226.0 L1140.0,358.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1140.0" cy="358.0" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="318.0" font-size="13.5" fill="#111827" font-weight="700" text-anchor="start" >Gate cut (dashed box)</text>
+<text x="1320.0" y="336.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >breaks every gate line at the row edge,</text>
+<text x="1320.0" y="354.4" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >so gates of adjacent rows don't short</text>
+<path d="M1312.0,314.0 L1161.0,380.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1161.0" cy="380.0" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="420.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="start" >Active gate (“poly” line)</text>
+<text x="1320.0" y="438.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >on a global vertical grid at CPP</text>
+<path d="M1312.0,416.0 L860.0,440.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="860.0" cy="440.0" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="500.0" font-size="13.5" fill="#2D5680" font-weight="700" text-anchor="start" >Active fins</text>
+<text x="1320.0" y="518.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >2 per device; on a global</text>
+<text x="1320.0" y="536.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >horizontal grid at fin pitch</text>
+<path d="M1312.0,496.0 L970.0,507.5" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="970.0" cy="507.5" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="592.0" font-size="13.5" fill="#6E35B3" font-weight="700" text-anchor="start" >Trench contact (MD)</text>
+<text x="1320.0" y="610.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >bar parallel to the gate,</text>
+<text x="1320.0" y="628.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >strapping the fins of one device</text>
+<path d="M1312.0,588.0 L940.0,617.5" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="940.0" cy="617.5" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="692.0" font-size="13.5" fill="#1F2937" font-weight="700" text-anchor="start" >Gate contact</text>
+<text x="1320.0" y="710.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >between the P and N fins</text>
+<path d="M1312.0,688.0 L876.0,720.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="876.0" cy="720.0" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="772.0" font-size="13.5" fill="#3B78B8" font-weight="700" text-anchor="start" >Fin grid (dashed)</text>
+<text x="1320.0" y="790.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >fins are patterned everywhere,</text>
+<text x="1320.0" y="808.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >then cut; unused tracks are empty</text>
+<path d="M1312.0,768.0 L1130.0,762.5" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1130.0" cy="762.5" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="872.0" font-size="13.5" fill="#6B5A4E" font-weight="700" text-anchor="start" >Dummy gate on the cell edge</text>
+<text x="1320.0" y="890.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >over a diffusion break; the</text>
+<text x="1320.0" y="908.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >boundary sits on its center</text>
+<path d="M1312.0,868.0 L1010.0,782.5" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1010.0" cy="782.5" r="2.6" fill="#7A8594"/>
+<text x="1320.0" y="980.0" font-size="13.5" fill="#1D4ED8" font-weight="700" text-anchor="start" >VSS rail (same layer)</text>
+<text x="1320.0" y="998.2" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >centered on the cell edge;</text>
+<text x="1320.0" y="1016.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >half belongs to the row below</text>
+<path d="M1312.0,976.0 L1140.0,1082.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1140.0" cy="1082.0" r="2.6" fill="#7A8594"/>
+<g id="attribution-footer">
+<line x1="28" y1="1394" x2="1572" y2="1394" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1572" y="1413" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>

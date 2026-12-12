@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="634" viewBox="0 0 1300 634" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1300" height="634" fill="#FFFFFF"/>
+<text x="30.0" y="40.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >What an MD trench contact looks like from above (layout view)</text>
+<text x="30.0" y="68.0" font-size="14" fill="#5B6573" font-weight="400" text-anchor="start" >Fig. 3 slices along a single fin, so MD shows up only as a pillar; from above it is a long vertical bar.</text>
+<text x="60.0" y="120.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >Planar: continuous active area, row of square contacts</text>
+<rect x="60.00" y="170.00" width="380.00" height="250.00" fill="#9CC0E3" stroke="#2D5680" stroke-width="1.2" />
+<rect x="235.00" y="145.00" width="30.00" height="300.00" fill="#E8843B" stroke="#8F4512" stroke-width="1.1" />
+<rect x="128.00" y="198.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="128.00" y="258.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="128.00" y="318.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="128.00" y="378.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="348.00" y="198.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="348.00" y="258.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="348.00" y="318.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<rect x="348.00" y="378.00" width="24.00" height="24.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1" />
+<text x="250.0" y="480.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="middle" >one row of point contacts (CA) on source and on drain</text>
+<text x="560.0" y="120.0" font-size="15" fill="#1F2937" font-weight="700" text-anchor="start" >FinFET: one MD bar spans all fins of the same transistor</text>
+<rect x="560.00" y="223.00" width="560.00" height="14.00" fill="#6E9BC5" stroke="#2D5680" stroke-width="1" />
+<rect x="560.00" y="333.00" width="560.00" height="14.00" fill="#6E9BC5" stroke="#2D5680" stroke-width="1" />
+<rect x="566.00" y="214.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="776.00" y="214.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="996.00" y="214.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="566.00" y="324.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="776.00" y="324.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="996.00" y="324.00" width="68.00" height="32.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1" rx="10"/>
+<rect x="684.00" y="160.00" width="32.00" height="260.00" fill="#E8843B" stroke="#8F4512" stroke-width="1.1" />
+<rect x="904.00" y="160.00" width="32.00" height="260.00" fill="#E8843B" stroke="#8F4512" stroke-width="1.1" />
+<rect x="586.00" y="195.00" width="28.00" height="180.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.1" fill-opacity="0.92"/>
+<circle cx="600" cy="210" r="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="796.00" y="195.00" width="28.00" height="180.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.1" fill-opacity="0.92"/>
+<circle cx="810" cy="210" r="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="1016.00" y="195.00" width="28.00" height="180.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.1" fill-opacity="0.92"/>
+<circle cx="1030" cy="210" r="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<text x="1135.0" y="235.0" font-size="13" fill="#2D5680" font-weight="700" text-anchor="start" >fin 1</text>
+<text x="1135.0" y="345.0" font-size="13" fill="#2D5680" font-weight="700" text-anchor="start" >fin 2</text>
+<text x="700.0" y="440.0" font-size="13" fill="#B4541A" font-weight="700" text-anchor="middle" >Gate 1</text>
+<text x="920.0" y="440.0" font-size="13" fill="#B4541A" font-weight="700" text-anchor="middle" >Gate 2</text>
+<text x="600.0" y="440.0" font-size="13" fill="#6E35B3" font-weight="700" text-anchor="middle" >MD</text>
+<text x="810.0" y="440.0" font-size="13" fill="#6E35B3" font-weight="700" text-anchor="middle" >MD</text>
+<text x="1030.0" y="440.0" font-size="13" fill="#6E35B3" font-weight="700" text-anchor="middle" >MD</text>
+<line x1="540.00" y1="230.00" x2="1120.00" y2="230.00" stroke="#C62828" stroke-width="1.6" stroke-dasharray="8,5" />
+<text x="534.0" y="235.0" font-size="13" fill="#C62828" font-weight="700" text-anchor="end" >B–B′</text>
+<text x="560.0" y="485.0" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >① Purple bar = MD: it runs vertically like the gates and lands on the S/D epi of both fin 1 and fin 2,</text>
+<text x="560.0" y="505.2" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >     tying their sources (or drains) into one terminal → the two fins act in parallel as one 2-fin transistor.</text>
+<text x="560.0" y="525.5" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >② White dot = via up to M0: even a single via on an MD bar brings both fins’ S/D terminal up to M0.</text>
+<text x="560.0" y="545.8" font-size="13.5" fill="#374151" font-weight="400" text-anchor="start" >③ Dashed line = the Fig. 3 cut: it follows fin 1 only, so MD appears as a short pillar.</text>
+<g id="attribution-footer">
+<line x1="28" y1="604" x2="1272" y2="604" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1272" y="623" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>

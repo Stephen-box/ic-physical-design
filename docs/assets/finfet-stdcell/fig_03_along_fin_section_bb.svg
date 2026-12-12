@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="959" viewBox="0 0 1420 959" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1420" height="959" fill="#FFFFFF"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >Fig. 3  Section B–B′ (along one fin): where source, drain, channel and CPP are</text>
+<text x="28.0" y="62.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >One NMOS fin of a 3-CPP cell (SDB-style edges, §5.2; NAND2 pull-down). Pink band = gated fin (wrapped front &amp; back, Fig. 2).</text>
+<text x="28.0" y="82.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >In a self-aligned SDB, the dummy-gate trench is itself refilled with dielectric; it is drawn as a gate here to show the poly grid.</text>
+<polygon points="175.00,344.20 1018.20,344.20 1018.20,215.00 175.00,215.00" fill="#F4F6F8" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<clipPath id="siclip3"><polygon points="175.00,704.60 1018.20,704.60 1018.20,344.20 1018.20,344.20 1018.20,459.80 1008.00,473.40 940.00,473.40 929.80,459.80 929.80,344.20 909.40,344.20 909.40,629.80 855.00,629.80 855.00,344.20 834.60,344.20 834.60,459.80 824.40,473.40 749.60,473.40 739.40,459.80 739.40,344.20 644.20,344.20 644.20,459.80 634.00,473.40 559.20,473.40 549.00,459.80 549.00,344.20 453.80,344.20 453.80,459.80 443.60,473.40 368.80,473.40 358.60,459.80 358.60,344.20 338.20,344.20 338.20,629.80 283.80,629.80 283.80,344.20 263.40,344.20 263.40,459.80 253.20,473.40 185.20,473.40 175.00,459.80 175.00,344.20 175.00,344.20"/></clipPath>
+<polygon points="175.00,704.60 1018.20,704.60 1018.20,344.20 1018.20,344.20 1018.20,459.80 1008.00,473.40 940.00,473.40 929.80,459.80 929.80,344.20 909.40,344.20 909.40,629.80 855.00,629.80 855.00,344.20 834.60,344.20 834.60,459.80 824.40,473.40 749.60,473.40 739.40,459.80 739.40,344.20 644.20,344.20 644.20,459.80 634.00,473.40 559.20,473.40 549.00,459.80 549.00,344.20 453.80,344.20 453.80,459.80 443.60,473.40 368.80,473.40 358.60,459.80 358.60,344.20 338.20,344.20 338.20,629.80 283.80,629.80 283.80,344.20 263.40,344.20 263.40,459.80 253.20,473.40 185.20,473.40 175.00,459.80 175.00,344.20 175.00,344.20" fill="#6E9BC5" stroke="#2D5680" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="175.0" y="507.4" width="843.2" height="37.4" fill="url(#pts)" clip-path="url(#siclip3)"/>
+<polygon points="283.80,629.80 338.20,629.80 338.20,344.20 283.80,344.20" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="855.00,629.80 909.40,629.80 909.40,344.20 855.00,344.20" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="175.00,473.40 253.20,473.40 263.40,459.80 263.40,334.00 243.00,313.60 175.00,313.60" fill="#2E8F8A" stroke="#16524F" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="358.60,459.80 368.80,473.40 443.60,473.40 453.80,459.80 453.80,334.00 433.40,313.60 379.00,313.60 358.60,334.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="549.00,459.80 559.20,473.40 634.00,473.40 644.20,459.80 644.20,334.00 623.80,313.60 569.40,313.60 549.00,334.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="739.40,459.80 749.60,473.40 824.40,473.40 834.60,459.80 834.60,334.00 814.20,313.60 759.80,313.60 739.40,334.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="929.80,459.80 940.00,473.40 1018.20,473.40 1018.20,313.60 950.20,313.60 929.80,334.00" fill="#2E8F8A" stroke="#16524F" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="186.90,327.20 244.70,327.20 244.70,215.00 186.90,215.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="377.30,327.20 435.10,327.20 435.10,215.00 377.30,215.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="567.70,327.20 625.50,327.20 625.50,215.00 567.70,215.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="758.10,327.20 815.90,327.20 815.90,215.00 758.10,215.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="948.50,327.20 1006.30,327.20 1006.30,215.00 948.50,215.00" fill="#8E4FD6" stroke="#4C1D95" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="263.40,344.20 280.40,344.20 280.40,262.60 263.40,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="341.60,344.20 358.60,344.20 358.60,262.60 341.60,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="280.40,344.20 341.60,344.20 341.60,262.60 280.40,262.60" fill="#B9A79A" stroke="#6B5B4F" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="280.40,344.20 341.60,344.20 341.60,262.60 280.40,262.60" fill="url(#hatch)" stroke="none" stroke-width="0" stroke-linejoin="round" opacity="0.45"/>
+<polygon points="453.80,344.20 470.80,344.20 470.80,262.60 453.80,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="532.00,344.20 549.00,344.20 549.00,262.60 532.00,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="470.80,344.20 532.00,344.20 532.00,262.60 470.80,262.60" fill="#F2C230" stroke="#A07800" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="478.28,336.72 524.52,336.72 524.52,262.60 478.28,262.60" fill="#E8843B" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="470.80,344.20 532.00,344.20 532.00,262.60 470.80,262.60" fill="none" stroke="#8F4512" stroke-width="1.0" stroke-linejoin="round" />
+<line x1="472.50" y1="348.62" x2="530.30" y2="348.62" stroke="#E5484D" stroke-width="3.2" />
+<polygon points="644.20,344.20 661.20,344.20 661.20,262.60 644.20,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="722.40,344.20 739.40,344.20 739.40,262.60 722.40,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="661.20,344.20 722.40,344.20 722.40,262.60 661.20,262.60" fill="#F2C230" stroke="#A07800" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="668.68,336.72 714.92,336.72 714.92,262.60 668.68,262.60" fill="#E8843B" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="661.20,344.20 722.40,344.20 722.40,262.60 661.20,262.60" fill="none" stroke="#8F4512" stroke-width="1.0" stroke-linejoin="round" />
+<line x1="662.90" y1="348.62" x2="720.70" y2="348.62" stroke="#E5484D" stroke-width="3.2" />
+<polygon points="834.60,344.20 851.60,344.20 851.60,262.60 834.60,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="912.80,344.20 929.80,344.20 929.80,262.60 912.80,262.60" fill="#C9D7C4" stroke="#7F9878" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="851.60,344.20 912.80,344.20 912.80,262.60 851.60,262.60" fill="#B9A79A" stroke="#6B5B4F" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="851.60,344.20 912.80,344.20 912.80,262.60 851.60,262.60" fill="url(#hatch)" stroke="none" stroke-width="0" stroke-linejoin="round" opacity="0.45"/>
+<rect x="175.0" y="215.0" width="136.0" height="489.6" fill="#FFFFFF" fill-opacity="0.55"/>
+<rect x="882.2" y="215.0" width="136.0" height="489.6" fill="#FFFFFF" fill-opacity="0.55"/>
+<text x="243.0" y="201.4" font-size="12" fill="#5B6573" font-weight="400" text-anchor="middle" >neighbor cell</text>
+<text x="950.2" y="201.4" font-size="12" fill="#5B6573" font-weight="400" text-anchor="middle" >neighbor cell</text>
+<rect x="470.8" y="344.2" width="61.2" height="156.4" fill="#E5484D" fill-opacity="0.28" stroke="#E5484D" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="501.4" y="368.6" font-size="12" fill="#FFFFFF" font-weight="700" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">channel</text>
+<text x="501.4" y="368.6" font-size="12" fill="#E5484D" font-weight="700" text-anchor="middle" >channel</text>
+<rect x="661.2" y="344.2" width="61.2" height="156.4" fill="#E5484D" fill-opacity="0.28" stroke="#E5484D" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="691.8" y="368.6" font-size="12" fill="#FFFFFF" font-weight="700" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">channel</text>
+<text x="691.8" y="368.6" font-size="12" fill="#E5484D" font-weight="700" text-anchor="middle" >channel</text>
+<line x1="175.00" y1="616.20" x2="1018.20" y2="616.20" stroke="#5B6B7B" stroke-width="1" stroke-dasharray="2,4" />
+<path d="M167,346.2 L161,346.2 L161,498.59999999999997 L167,498.59999999999997" stroke="#E5484D" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="153.0" y="420.4" font-size="13" fill="#E5484D" font-weight="700" text-anchor="end" >exposed fin</text>
+<text x="153.0" y="437.4" font-size="12" fill="#5B6573" font-weight="400" text-anchor="end" >wrapped by gate</text>
+<path d="M167,502.59999999999997 L161,502.59999999999997 L161,614.2 L167,614.2" stroke="#5B6B7B" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="153.0" y="556.4" font-size="13" fill="#5B6B7B" font-weight="700" text-anchor="end" >subfin</text>
+<text x="153.0" y="573.4" font-size="12" fill="#5B6573" font-weight="400" text-anchor="end" >inside STI</text>
+<path d="M167,618.2 L161,618.2 L161,702.5999999999999 L167,702.5999999999999" stroke="#5B6B7B" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="153.0" y="658.4" font-size="13" fill="#5B6B7B" font-weight="700" text-anchor="end" >substrate</text>
+<text x="153.0" y="675.4" font-size="12" fill="#5B6573" font-weight="400" text-anchor="end" >below trenches</text>
+<line x1="175.00" y1="500.60" x2="1018.20" y2="500.60" stroke="#5B6B7B" stroke-width="1.1" stroke-dasharray="6,4" />
+<line x1="406.2" y1="402.0" x2="787.0" y2="402.0" stroke="#E5484D" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arrc)"/>
+<text x="596.6" y="426.0" font-size="12.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">electron flow when both gates are ON</text>
+<text x="596.6" y="426.0" font-size="12.5" fill="#E5484D" font-weight="700" text-anchor="middle" >electron flow when both gates are ON</text>
+<text x="406.2" y="201.4" font-size="12.5" fill="#4C1D95" font-weight="700" text-anchor="middle" >source</text>
+<text x="596.6" y="201.4" font-size="12.5" fill="#4C1D95" font-weight="700" text-anchor="middle" >shared S/D</text>
+<text x="787.0" y="201.4" font-size="12.5" fill="#4C1D95" font-weight="700" text-anchor="middle" >drain</text>
+<line x1="311.00" y1="153.80" x2="311.00" y2="806.60" stroke="#15803D" stroke-width="1.4" stroke-dasharray="8,4" />
+<line x1="882.20" y1="153.80" x2="882.20" y2="806.60" stroke="#15803D" stroke-width="1.4" stroke-dasharray="8,4" />
+<text x="311.0" y="138.2" font-size="12" fill="#15803D" font-weight="700" text-anchor="middle" >cell boundary</text>
+<text x="882.2" y="138.2" font-size="12" fill="#15803D" font-weight="700" text-anchor="middle" >cell boundary</text>
+<line x1="501.40" y1="262.60" x2="501.40" y2="178.20" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="691.80" y1="262.60" x2="691.80" y2="178.20" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="501.4" y1="174.2" x2="691.8" y2="174.2" stroke="#C62828" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="596.6" y="164.2" font-size="14" fill="#C62828" font-weight="700" text-anchor="middle" >1 CPP</text>
+<text x="501.4" y="289.8" font-size="12" fill="#FFFFFF" font-weight="700" text-anchor="middle" >L_g</text>
+<line x1="313.0" y1="745.4" x2="499.4" y2="745.4" stroke="#15803D" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="406.2" y="738.4" font-size="12" fill="#15803D" font-weight="700" text-anchor="middle" >1 SITE = 1 CPP</text>
+<line x1="503.4" y1="745.4" x2="689.8" y2="745.4" stroke="#15803D" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="596.6" y="738.4" font-size="12" fill="#15803D" font-weight="700" text-anchor="middle" >1 SITE = 1 CPP</text>
+<line x1="693.8" y1="745.4" x2="880.2" y2="745.4" stroke="#15803D" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="787.0" y="738.4" font-size="12" fill="#15803D" font-weight="700" text-anchor="middle" >1 SITE = 1 CPP</text>
+<line x1="311.0" y1="793.0" x2="882.2" y2="793.0" stroke="#15803D" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="596.6" y="813.0" font-size="13" fill="#15803D" font-weight="700" text-anchor="middle" >cell width = 3 CPP = 3 SITEs  (boundaries sit on dummy-gate centers)</text>
+<text x="1120.0" y="232.0" font-size="13" fill="#6E35B3" font-weight="700" text-anchor="start" >Trench contact (MD)</text>
+<text x="1120.0" y="248.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >connects S/D up to M0/M1; runs</text>
+<text x="1120.0" y="265.8" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >parallel to the gate, across fins</text>
+<path d="M1112.0,228.0 L800.6,242.2" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="800.6" cy="242.2" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="312.0" font-size="13" fill="#6B5B4F" font-weight="700" text-anchor="start" >Dummy gate on a diffusion break</text>
+<text x="1120.0" y="328.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >fin is cut and filled with oxide;</text>
+<text x="1120.0" y="345.8" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >shared by the two abutting cells</text>
+<path d="M1112.0,308.0 L892.4,303.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="892.4" cy="303.4" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="392.0" font-size="13" fill="#B4541A" font-weight="700" text-anchor="start" >Active gate</text>
+<text x="1120.0" y="408.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >high-k (yellow) + metal; spacers</text>
+<text x="1120.0" y="425.8" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >(green) separate it from the contacts</text>
+<path d="M1112.0,388.0 L705.4,310.2" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="705.4" cy="310.2" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="472.0" font-size="13" fill="#1F6E6A" font-weight="700" text-anchor="start" >Raised S/D epi (N+, e.g. Si:P)</text>
+<text x="1120.0" y="488.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >grown in a recess etched into the fin</text>
+<path d="M1112.0,468.0 L819.3,439.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="819.3" cy="439.4" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="600.0" font-size="13" fill="#5B6B7B" font-weight="700" text-anchor="start" >STI top level (dashed)</text>
+<text x="1120.0" y="616.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >oxide beside the fin, out of this plane</text>
+<path d="M1112.0,596.0 L984.2,500.6" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="984.2" cy="500.6" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="664.0" font-size="13" fill="#1E3A5F" font-weight="700" text-anchor="start" >Punch-through stopper</text>
+<text x="1120.0" y="680.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >under the channel, at the fin base</text>
+<path d="M1112.0,660.0 L841.4,527.8" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="841.4" cy="527.8" r="2.6" fill="#7A8594"/>
+<text x="1120.0" y="728.0" font-size="13" fill="#2D5680" font-weight="700" text-anchor="start" >Fin body = substrate Si</text>
+<text x="1120.0" y="744.9" font-size="13" fill="#5B6573" font-weight="400" text-anchor="start" >continuous crystal; p-type (P-well)</text>
+<path d="M1112.0,724.0 L841.4,595.8" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="841.4" cy="595.8" r="2.6" fill="#7A8594"/>
+<rect x="30.00" y="841.00" width="1360.00" height="58.00" fill="#F1F6FB" stroke="#BFD3E6" stroke-width="1" rx="8"/>
+<text x="46.0" y="865.0" font-size="12.8" fill="#374151" font-weight="400" text-anchor="start" >How it switches:  gate OFF → the p-type body between the N+ source and drain blocks electrons.  Gate ON (V_GS &gt; V_T) → the field through the high-k pulls electrons to the gated fin surfaces,</text>
+<text x="46.0" y="883.6" font-size="12.8" fill="#374151" font-weight="400" text-anchor="start" >forming a thin n-type layer that links source to drain. One transistor = one gate crossing its fins; fins under the same gate act in parallel.</text>
+<g id="attribution-footer">
+<line x1="28" y1="929" x2="1392" y2="929" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1392" y="948" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>

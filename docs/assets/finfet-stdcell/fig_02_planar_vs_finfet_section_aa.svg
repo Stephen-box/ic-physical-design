@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="956" viewBox="0 0 1320 956" font-family="Inter, 'Segoe UI', Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#7A8594"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7D6B5E" stroke-width="1.4"/></pattern><pattern id="pts" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#1E3A5F" fill-opacity="0.55"/></pattern><pattern id="removed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9AA6B2" stroke-width="1"/></pattern></defs>
+<rect width="1320" height="956" fill="#FFFFFF"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start" >Fig. 2  Section A–A′ (along the gate, across the fins): why a fin, and how fin and substrate relate</text>
+<text x="28.0" y="62.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >Same cut, same scale (generic 3-fin NMOS window, illustrative ~7/5 nm-class proportions; p-type body, electrons form the channel).</text>
+<text x="28.0" y="82.0" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >Source and drain lie in front of and behind the page, so current flows perpendicular to it.</text>
+<text x="250.0" y="138.0" font-size="15.5" fill="#1F2937" font-weight="700" text-anchor="start" >(a) Planar MOSFET — gate on ONE side</text>
+<polygon points="278.80,297.76 545.20,297.76 545.20,220.00 278.80,220.00" fill="#E8843B" stroke="#8F4512" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="278.80,306.40 545.20,306.40 545.20,297.76 278.80,297.76" fill="#F2C230" stroke="#A07800" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="250.00,702.40 574.00,702.40 574.00,306.40 250.00,306.40" fill="#6E9BC5" stroke="#2D5680" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="250.00,450.40 300.40,450.40 300.40,306.40 250.00,306.40" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="523.60,450.40 574.00,450.40 574.00,306.40 523.60,306.40" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<line x1="302.20" y1="310.36" x2="521.80" y2="310.36" stroke="#E5484D" stroke-width="3" />
+<line x1="350.8" y1="259.6" x2="350.8" y2="338.8" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="412.0" y1="259.6" x2="412.0" y2="338.8" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="473.2" y1="259.6" x2="473.2" y2="338.8" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<ellipse cx="412.0" cy="396.4" rx="86.4" ry="32.4" fill="#FFFFFF" fill-opacity="0.18" stroke="#E5484D" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="30.0" y="260.0" font-size="13.5" fill="#B4541A" font-weight="700" text-anchor="start" >Gate</text>
+<path d="M68.0,256.0 L300.4,248.8" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="300.4" cy="248.8" r="2.6" fill="#7A8594"/>
+<text x="30.0" y="338.0" font-size="13.5" fill="#A07800" font-weight="700" text-anchor="start" >Gate dielectric</text>
+<text x="30.0" y="355.6" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >(thin insulator)</text>
+<path d="M142.0,334.0 L286.0,302.1" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="286.0" cy="302.1" r="2.6" fill="#7A8594"/>
+<text x="30.0" y="400.0" font-size="13.5" fill="#E5484D" font-weight="700" text-anchor="start" >Channel</text>
+<text x="30.0" y="417.6" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >top surface only</text>
+<path d="M92.0,396.0 L322.0,310.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="322.0" cy="310.4" r="2.6" fill="#7A8594"/>
+<text x="30.0" y="465.0" font-size="13.5" fill="#E5484D" font-weight="700" text-anchor="start" >Far from the gate</text>
+<text x="30.0" y="482.6" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >weak control here →</text>
+<text x="30.0" y="500.1" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >leaks when “off”</text>
+<path d="M158.0,461.0 L336.4,396.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="336.4" cy="396.4" r="2.6" fill="#7A8594"/>
+<text x="30.0" y="550.0" font-size="13.5" fill="#5B6B7B" font-weight="700" text-anchor="start" >STI oxide</text>
+<path d="M100.0,546.0 L275.2,439.6" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="275.2" cy="439.6" r="2.6" fill="#7A8594"/>
+<text x="30.0" y="630.0" font-size="13.5" fill="#2D5680" font-weight="700" text-anchor="start" >Si substrate / P-well</text>
+<text x="30.0" y="647.5" font-size="13.5" fill="#5B6573" font-weight="400" text-anchor="start" >(p-type body)</text>
+<path d="M196.0,626.0 L322.0,576.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="322.0" cy="576.4" r="2.6" fill="#7A8594"/>
+<line x1="300.4" y1="728.4" x2="523.6" y2="728.4" stroke="#C62828" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="412.0" y="744.9" font-size="12.5" fill="#C62828" font-weight="700" text-anchor="middle" >device width W (drawn freely in layout)</text>
+<text x="700.0" y="138.0" font-size="15.5" fill="#1F2937" font-weight="700" text-anchor="start" >(b) Bulk FinFET — gate on THREE sides</text>
+<polygon points="700.00,472.00 1060.00,472.00 1060.00,220.00 700.00,220.00" fill="#E8843B" stroke="#8F4512" stroke-width="1.1" stroke-linejoin="round" />
+<polygon points="700.00,594.40 750.40,594.40 754.61,472.00 700.00,472.00" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="700.00,472.00 754.61,472.00 754.61,465.95 700.00,465.95" fill="#F2C230" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="793.60,594.40 858.40,594.40 862.61,472.00 789.39,472.00" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="789.39,472.00 862.61,472.00 862.61,465.95 789.39,465.95" fill="#F2C230" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="901.60,594.40 966.40,594.40 970.61,472.00 897.39,472.00" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="897.39,472.00 970.61,472.00 970.61,465.95 897.39,465.95" fill="#F2C230" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="1009.60,594.40 1060.00,594.40 1060.00,472.00 1005.39,472.00" fill="#DCE3EA" stroke="#8A99A8" stroke-width="1.0" stroke-linejoin="round" />
+<polygon points="1005.39,472.00 1060.00,472.00 1060.00,465.95 1005.39,465.95" fill="#F2C230" stroke="none" stroke-width="1.0" stroke-linejoin="round" />
+<clipPath id="siclip"><polygon points="700.00,702.40 1060.00,702.40 1060.00,594.40 1009.60,594.40 999.70,306.40 976.30,306.40 966.40,594.40 901.60,594.40 891.70,306.40 868.30,306.40 858.40,594.40 793.60,594.40 783.70,306.40 760.30,306.40 750.40,594.40 700.00,594.40"/></clipPath>
+<polygon points="700.00,702.40 1060.00,702.40 1060.00,594.40 1009.60,594.40 999.70,306.40 976.30,306.40 966.40,594.40 901.60,594.40 891.70,306.40 868.30,306.40 858.40,594.40 793.60,594.40 783.70,306.40 760.30,306.40 750.40,594.40 700.00,594.40" fill="#6E9BC5" stroke="#2D5680" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="700.0" y="479.2" width="360.0" height="39.6" fill="url(#pts)" clip-path="url(#siclip)"/>
+<polygon points="745.97,472.00 751.66,297.76 792.34,297.76 798.03,472.00 789.39,472.00 783.70,306.40 760.30,306.40 754.61,472.00" fill="#F2C230" stroke="#A07800" stroke-width="0.7" stroke-linejoin="round" />
+<path d="M758.2,470.2 L763.9,310.0 L780.1,310.0 L785.8,470.2" stroke="#E5484D" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="853.97,472.00 859.66,297.76 900.34,297.76 906.03,472.00 897.39,472.00 891.70,306.40 868.30,306.40 862.61,472.00" fill="#F2C230" stroke="#A07800" stroke-width="0.7" stroke-linejoin="round" />
+<path d="M866.2,470.2 L871.9,310.0 L888.1,310.0 L893.8,470.2" stroke="#E5484D" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="961.97,472.00 967.66,297.76 1008.34,297.76 1014.03,472.00 1005.39,472.00 999.70,306.40 976.30,306.40 970.61,472.00" fill="#F2C230" stroke="#A07800" stroke-width="0.7" stroke-linejoin="round" />
+<path d="M974.2,470.2 L979.9,310.0 L996.1,310.0 L1001.8,470.2" stroke="#E5484D" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="826.3" y1="374.8" x2="860.5" y2="374.8" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="933.7" y1="410.8" x2="899.5" y2="410.8" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="880.0" y1="259.6" x2="880.0" y2="301.0" stroke="#7C2D12" stroke-width="2" marker-end="url(#arrg)"/>
+<line x1="684.0" y1="306.4" x2="684.0" y2="472.0" stroke="#C62828" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="677.0" y="393.8" font-size="13" fill="#C62828" font-weight="700" text-anchor="end" >H_fin</text>
+<line x1="680.00" y1="306.40" x2="760.30" y2="306.40" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<text x="677.0" y="411.2" font-size="11.5" fill="#C62828" font-weight="400" text-anchor="end" >gated</text>
+<line x1="684.0" y1="472.0" x2="684.0" y2="594.4" stroke="#5B6573" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="677.0" y="537.8" font-size="13" fill="#5B6573" font-weight="700" text-anchor="end" >subfin</text>
+<text x="677.0" y="555.2" font-size="11.5" fill="#5B6573" font-weight="400" text-anchor="end" >not gated</text>
+<line x1="772.00" y1="297.76" x2="772.00" y2="196.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="880.00" y1="297.76" x2="880.00" y2="196.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="772.0" y1="200.0" x2="880.0" y2="200.0" stroke="#C62828" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="826.0" y="193.0" font-size="12.5" fill="#C62828" font-weight="700" text-anchor="middle" >fin pitch</text>
+<line x1="973.45" y1="389.20" x2="973.45" y2="203.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<line x1="1002.55" y1="389.20" x2="1002.55" y2="203.00" stroke="#C62828" stroke-width="1" stroke-dasharray="3,3" />
+<circle cx="973.5" cy="389.2" r="1.8" fill="#C62828"/><circle cx="1002.5" cy="389.2" r="1.8" fill="#C62828"/>
+<text x="988.0" y="193.0" font-size="12.5" fill="#C62828" font-weight="700" text-anchor="middle" >W_fin</text>
+<line x1="959.5" y1="200.0" x2="973.5" y2="200.0" stroke="#C62828" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="1016.5" y1="200.0" x2="1002.5" y2="200.0" stroke="#C62828" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="1068.0" y="248.0" font-size="13.2" fill="#B4541A" font-weight="700" text-anchor="start" >Metal gate</text>
+<text x="1068.0" y="265.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >fills the space between fins</text>
+<path d="M1060.0,244.0 L1034.8,248.8" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1034.8" cy="248.8" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="310.0" font-size="13.2" fill="#A07800" font-weight="700" text-anchor="start" >High-k dielectric</text>
+<text x="1068.0" y="327.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >lines the gate trench</text>
+<path d="M1060.0,306.0 L1005.3,342.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1005.3" cy="342.4" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="372.0" font-size="13.2" fill="#E5484D" font-weight="700" text-anchor="start" >Channel: top + 2 sidewalls</text>
+<text x="1068.0" y="389.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >all within a few nm of the gate</text>
+<path d="M1060.0,368.0 L999.3,400.0" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="999.3" cy="400.0" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="440.0" font-size="13.2" fill="#5B6B7B" font-weight="700" text-anchor="start" >STI oxide</text>
+<text x="1068.0" y="457.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >sets where the gate starts</text>
+<path d="M1060.0,436.0 L1045.6,486.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1045.6" cy="486.4" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="502.0" font-size="13.2" fill="#1E3A5F" font-weight="700" text-anchor="start" >Punch-through stopper</text>
+<text x="1068.0" y="519.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >heavy p-doping at the fin base</text>
+<text x="1068.0" y="536.3" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >blocks leakage below the channel</text>
+<path d="M1060.0,498.0 L988.0,497.2" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="988.0" cy="497.2" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="582.0" font-size="13.2" fill="#2D5680" font-weight="700" text-anchor="start" >Same Si, no interface</text>
+<text x="1068.0" y="599.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >fin = ridge etched into the wafer;</text>
+<text x="1068.0" y="616.3" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >subfin is buried, not gated</text>
+<path d="M1060.0,578.0 L1001.2,558.4" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1001.2" cy="558.4" r="2.6" fill="#7A8594"/>
+<text x="1068.0" y="660.0" font-size="13.2" fill="#2D5680" font-weight="700" text-anchor="start" >Substrate / P-well</text>
+<text x="1068.0" y="677.2" font-size="13.2" fill="#5B6573" font-weight="400" text-anchor="start" >body tied to VSS via well taps</text>
+<path d="M1060.0,656.0 L1034.8,659.2" stroke="#7A8594" stroke-width="1.1" fill="none"/><circle cx="1034.8" cy="659.2" r="2.6" fill="#7A8594"/>
+<rect x="30.00" y="764.00" width="560.00" height="128.00" fill="#FBF3F3" stroke="#E7C3C3" stroke-width="1" rx="8"/>
+<text x="46.0" y="790.0" font-size="13.2" fill="#9F1D1D" font-weight="700" text-anchor="start" >Planar: one gated surface</text>
+<text x="46.0" y="808.2" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >As the gate gets shorter, the drain's field reaches the deep region the</text>
+<text x="46.0" y="826.4" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >gate cannot control, so the transistor no longer turns off cleanly (leakage).</text>
+<rect x="640.00" y="764.00" width="650.00" height="128.00" fill="#F1F6FB" stroke="#BFD3E6" stroke-width="1" rx="8"/>
+<text x="656.0" y="790.0" font-size="13.2" fill="#1E3A5F" font-weight="700" text-anchor="start" >FinFET: the body is a thin fin wrapped on three sides</text>
+<text x="656.0" y="808.2" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >Every point of the channel is close to the gate → it turns off hard.</text>
+<text x="656.0" y="826.4" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >Effective width: W_eff,1-fin ≈ 2·H_fin + W_fin per fin;  W_eff = N_fin·W_eff,1-fin.</text>
+<text x="656.0" y="844.6" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >Width comes in whole fins (fin quantization), set by the fin grid.</text>
+<text x="656.0" y="862.9" font-size="13.2" fill="#4B5563" font-weight="400" text-anchor="start" >In layout, fins run horizontally, so fin pitch stacks vertically: row height = N × fin pitch.</text>
+<g id="attribution-footer">
+<line x1="28" y1="926" x2="1292" y2="926" stroke="#E5E7EB" stroke-width="1"/>
+<text x="1292" y="945" font-size="11.5" fill="#94A3B8" font-weight="400" text-anchor="end">© Bogues Huang · stephen-box.github.io/ic-physical-design · CC BY-NC-SA 4.0</text>
+</g>
+</svg>
